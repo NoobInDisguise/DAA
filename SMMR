@@ -1,0 +1,13 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+void SMMR(int i,int j,int a[j+1][j+1], int b[j+1][j+1]){
+	if (j-1)==0{
+		c[0][0]=a[0][0]*b[0][0];
+	}else{
+		a[i][j]=SMMR(i,1/2,a,b,c)+SMMR(i+1/2,j,a,b,c);
+		c[i][j+1]=SMMR(i,j/2+1,a,b,c)+SMMR(i+1/2,j/2+1,a,b,c);
+		c[i+1][j]=SMMR(i+1/2,j/2+1,a,b,c)+SMMR(i+1/2,j/2+1,a,b,c);
+		c[i+1][j+1]=SMMR(i+1/2,j/2+1,a,b,c)+SMMR(i+1/2,j,a,b,c);
+	}
+}

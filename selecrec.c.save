@@ -1,0 +1,18 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+
+void selectionsort(int *a, int len){
+	int temp;
+	if (len<=1) return;
+	int  min_indx=0;
+	for(int i=1, i<len, i++){
+		if(a[i] < a[min_indx]{
+			min_indx = i;
+		}
+	}
+
+
+	
+
+
